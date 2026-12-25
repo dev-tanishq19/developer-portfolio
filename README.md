@@ -1,104 +1,52 @@
-# Tanishq Kalra — Portfolio
+# TANISHQ KALRA
 
-A premium, dark-minimalist personal portfolio website for web developer Tanishq Kalra.
+**Aspiring Software Developer | B.Tech IT**
 
-Built with **React**, **Vite** and **Tailwind CSS v4**, using **Lucide** icons.
+A professional portfolio showcasing modern digital experiences, focusing on clean architecture, performance, and refined design.
 
-## Tech stack
+[**Visit Live Portfolio**](https://github.com/dev-tanishq19/developer-portfolio) · [**GitHub**](https://github.com/dev-tanishq19) · [**LinkedIn**](https://www.linkedin.com/in/tanishq-kalra/)
 
-- React 19
-- Vite 8
-- Tailwind CSS v4 (via `@tailwindcss/vite`)
-- Lucide React icons
+---
 
-## Getting started
+## About
+I am a software developer with a strong interest in web technologies and engineering elegant solutions to complex problems. This portfolio represents my commitment to learning, creativity, and the craft of building useful, performant digital products.
+
+---
+
+## Featured Projects
+
+| Project | Description | Live Demo |
+| :--- | :--- | :--- |
+| **Ember & Oak** | Premium restaurant website with refined typography and a seamless reservation flow. | [Live](https://ember-and-oak-restaurant-lime.vercel.app/) |
+| **NORTHLINE FITNESS** | Immersive strength & conditioning studio website featuring interactive schedules and membership plans. | [Live](https://northline-fitness.vercel.app/) |
+| **ATELIER ESTATES** | Editorial real estate platform with architectural photography and interactive property search. | [Live](https://atelier-estates-sigma.vercel.app/) |
+
+---
+
+## Tech Stack
+*Core technologies used to build this portfolio:*
+
+- **Frontend**: React, JavaScript, Tailwind CSS
+- **Tools**: Vite, Git, GitHub, VS Code
+
+---
+
+## Getting Started
 
 ```bash
 # Install dependencies
 npm install
 
-# Start the dev server
+# Start the development server
 npm run dev
 
-# Production build
+# Build for production
 npm run build
-
-# Preview the production build locally
-npm run preview
-
-# Lint
-npm run lint
 ```
 
-## Customising content
+---
 
-All site content (name, email, social links, skills, projects, services) lives in one
-file: `src/data/site.js`. Edit it there — nothing else needs to change.
-
-Key items to update before going live:
-
-- `email` — your real contact email
-- `github` / `linkedin` — your real profile URLs
-- `projects[].githubUrl` — the GitHub repo link for each project (currently empty)
-
-## Deploying
-
-The site is a static Vite build — the `dist/` folder can be hosted anywhere static files are served.
-
-### Vercel
-
-```bash
-npm i -g vercel
-vercel
-```
-
-Import the repo at vercel.com, or run `vercel --prod` from the project root.
-Framework preset: **Vite**. Build command: `npm run build`. Output: `dist`.
-
-### Netlify
-
-```bash
-npm i -g netlify-cli
-netlify deploy --prod
-```
-
-Build command: `npm run build`. Publish directory: `dist`.
-
-### GitHub Pages
-
-```bash
-npm run build
-npx gh-pages -d dist
-```
-
-(Set `base: "./"` in `vite.config.js` for a project-page subpath.)
-
-## Project structure
-
-```
-src/
-├── App.jsx              # Page assembly
-├── main.jsx             # React entry
-├── index.css            # Tailwind + design tokens
-├── data/
-│   └── site.js          # All editable content
-└── components/
-    ├── Navigation.jsx   # Header + responsive mobile menu
-    ├── Hero.jsx         # Intro headline + CTAs
-    ├── About.jsx        # Professional introduction
-    ├── Skills.jsx       # Technical skill categories
-    ├── Projects.jsx     # Featured projects
-    ├── ProjectPreview.jsx  # Inline SVG site preview
-    ├── Services.jsx     # Services offered
-    ├── Contact.jsx      # Contact channels
-    ├── Footer.jsx       # Copyright + social + back-to-top
-    └── SectionHeading.jsx  # Shared section header
-```
-
-## Accessibility & performance
-
-- Semantic landmarks, labelled sections and `aria` attributes
-- Keyboard-visible focus states, Escape-closes-mobile-menu
-- `prefers-reduced-motion` respected
-- Inline SVG project previews (no image requests, no layout shift)
-- System font fallbacks, preconnected Google Fonts
+## Connect
+- **Email**: [k.tanishq1905@gmail.com](mailto:k.tanishq1905@gmail.com)
+- **GitHub**: [github.com/dev-tanishq19](https://github.com/dev-tanishq19)
+- **LinkedIn**: [linkedin.com/in/tanishq-kalra](https://www.linkedin.com/in/tanishq-kalra/)
