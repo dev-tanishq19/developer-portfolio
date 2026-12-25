@@ -4,7 +4,7 @@
 
 A professional portfolio showcasing modern digital experiences, focusing on clean architecture, performance, and refined design.
 
-[**Visit Live Portfolio**](https://github.com/dev-tanishq19/developer-portfolio) · [**GitHub**](https://github.com/dev-tanishq19) · [**LinkedIn**](https://www.linkedin.com/in/tanishq-kalra/)
+[**Visit Live Portfolio**]([https://github.com/dev-tanishq19/developer-portfolio](https://developer-portfolio-alpha-drab.vercel.app/)) · [**GitHub**](https://github.com/dev-tanishq19) · [**LinkedIn**](https://www.linkedin.com/in/tanishq-kalra/)
 
 ---
 
